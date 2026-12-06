@@ -42,6 +42,7 @@ h2{color:var(--navy);font-size:clamp(27px,3vw,35px);line-height:1.2;margin:0 0 1
 .step{background:#fff;border:1px solid #e3eaf2;border-radius:10px;padding:18px}
 .step strong{display:block;color:var(--blue);margin-bottom:5px}
 .notice{background:#fff8e8;border-left:4px solid var(--gold);padding:16px 18px;border-radius:7px;color:#59451f;margin-top:22px}
+.package-card{display:flex;flex-direction:column;align-items:flex-start}.package-card .btn{margin-top:auto}.sample-label{font-size:12px;font-weight:700;color:#76520b;background:#fff3d5;border-radius:20px;padding:4px 10px;display:inline-block;margin-bottom:10px}.policy-list{padding-left:22px}.policy-list li{margin:9px 0}
 .contact-panel{background:var(--navy);color:#fff;border-radius:14px;padding:30px}
 .contact-panel h2{color:#fff}
 .contact-panel a{color:var(--gold)}
@@ -64,10 +65,12 @@ footer{background:#0b1b2d;color:#dce5ef;text-align:center;padding:26px 7%;font-s
   <nav aria-label="Main navigation">
     <a href="#about" data-en="About" data-bn="আমাদের সম্পর্কে">About</a>
     <a href="#services" data-en="Services" data-bn="সেবাসমূহ">Services</a>
+    <a href="#portfolio" data-en="Portfolio" data-bn="নমুনা কাজ">Portfolio</a>
     <a href="#training" data-en="Training" data-bn="প্রশিক্ষণ">Training</a>
     <a href="#career" data-en="Jobs & Career" data-bn="চাকরি ও ক্যারিয়ার">Jobs & Career</a>
     <a href="#freelancing" data-en="Freelancing" data-bn="ফ্রিল্যান্সিং">Freelancing</a>
     <a href="#contact" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+    <a href="#policies" data-en="Policies" data-bn="নীতিমালা">Policies</a>
     <button class="lang" id="languageToggle" type="button">বাংলা</button>
   </nav>
 </header>
@@ -102,6 +105,30 @@ footer{background:#0b1b2d;color:#dce5ef;text-align:center;padding:26px 7%;font-s
   </div>
  </div>
 </section>
+
+<section id="portfolio" class="soft">
+ <div class="inner">
+  <h2 data-en="Sample Work & Portfolio" data-bn="নমুনা কাজ ও পোর্টফোলিও">Sample Work & Portfolio</h2>
+  <p class="lead" data-en="These are illustrative sample-work ideas to show the types of tasks we can prepare. They are not presented as completed client projects. Ask us for a relevant sample before placing an order." data-bn="কী ধরনের কাজ করা যেতে পারে তা বোঝাতে এখানে নমুনা কাজের ধারণা দেওয়া হয়েছে। এগুলো সম্পন্ন ক্লায়েন্ট প্রজেক্ট হিসেবে দাবি করা হচ্ছে না। অর্ডারের আগে আপনার প্রয়োজন অনুযায়ী নমুনা দেখতে চাইতে পারেন।">These are illustrative sample-work ideas to show the types of tasks we can prepare. They are not presented as completed client projects. Ask us for a relevant sample before placing an order.</p>
+  <div class="grid">
+   <article class="card"><span class="sample-label" data-en="Illustrative sample" data-bn="নমুনার ধারণা">Illustrative sample</span><h3 data-en="Excel Data Cleaning" data-bn="এক্সেল ডাটা পরিষ্কার">Excel Data Cleaning</h3><p data-en="Organizing columns, removing duplicate entries, standardizing formats and checking missing values." data-bn="কলাম সাজানো, ডুপ্লিকেট তথ্য শনাক্ত, ফরম্যাট এক করা এবং অসম্পূর্ণ তথ্য পরীক্ষা।">Organizing columns, removing duplicate entries, standardizing formats and checking missing values.</p></article>
+   <article class="card"><span class="sample-label" data-en="Illustrative sample" data-bn="নমুনার ধারণা">Illustrative sample</span><h3 data-en="Monthly Excel Report" data-bn="মাসিক এক্সেল রিপোর্ট">Monthly Excel Report</h3><p data-en="A sample summary report with formulas, PivotTable, charts and a simple dashboard." data-bn="ফর্মুলা, PivotTable, চার্ট এবং সাধারণ ড্যাশবোর্ডসহ একটি নমুনা সারসংক্ষেপ রিপোর্ট।">A sample summary report with formulas, PivotTable, charts and a simple dashboard.</p></article>
+   <article class="card"><span class="sample-label" data-en="Illustrative sample" data-bn="নমুনার ধারণা">Illustrative sample</span><h3 data-en="Data Entry & Verification" data-bn="ডাটা এন্ট্রি ও যাচাই">Data Entry & Verification</h3><p data-en="A structured data-entry sheet with validation rules and a basic quality-check checklist." data-bn="ভ্যালিডেশন নিয়ম ও প্রাথমিক মান যাচাই তালিকাসহ একটি সাজানো ডাটা এন্ট্রি শিট।">A structured data-entry sheet with validation rules and a basic quality-check checklist.</p></article>
+  </div>
+ </div>
+</section>
+<section id="packages">
+ <div class="inner">
+  <h2 data-en="Service Packages & Pricing" data-bn="সেবার প্যাকেজ ও মূল্য">Service Packages & Pricing</h2>
+  <p class="lead" data-en="Every task is different, so we provide a quotation after reviewing the file, volume, deadline and required output. Contact us for a clear price before work begins. No payment is requested just to discuss a project." data-bn="প্রতিটি কাজের ধরন আলাদা। ফাইল, কাজের পরিমাণ, সময়সীমা ও প্রয়োজনীয় আউটপুট দেখে মূল্য জানানো হবে। কাজ শুরুর আগে পরিষ্কার মূল্য জানতে যোগাযোগ করুন। কাজের বিষয়ে আলোচনা করার জন্য কোনো টাকা চাওয়া হয় না।">Every task is different, so we provide a quotation after reviewing the file, volume, deadline and required output. Contact us for a clear price before work begins. No payment is requested just to discuss a project.</p>
+  <div class="grid">
+   <article class="card package-card"><span class="tag" data-en="Package 1" data-bn="প্যাকেজ ১">Package 1</span><h3 data-en="Basic Data Entry" data-bn="বেসিক ডাটা এন্ট্রি">Basic Data Entry</h3><p data-en="For typing, copying, organizing and checking small data sets." data-bn="টাইপিং, কপি, ছোট ডাটাসেট সাজানো ও যাচাইয়ের জন্য।">For typing, copying, organizing and checking small data sets.</p><p><strong data-en="Price: Custom quotation" data-bn="মূল্য: কাজ দেখে নির্ধারণ">Price: Custom quotation</strong></p><a class="btn" href="mailto:zakirhs917@gmail.com?subject=Basic%20Data%20Entry%20Quote" data-en="Request a Quote" data-bn="মূল্য জানতে চান">Request a Quote</a></article>
+   <article class="card package-card"><span class="tag" data-en="Package 2" data-bn="প্যাকেজ ২">Package 2</span><h3 data-en="Excel & Reporting" data-bn="এক্সেল ও রিপোর্টিং">Excel & Reporting</h3><p data-en="For spreadsheet formatting, formulas, summaries, charts and reporting." data-bn="স্প্রেডশিট ফরম্যাটিং, ফর্মুলা, সারসংক্ষেপ, চার্ট ও রিপোর্টিংয়ের জন্য।">For spreadsheet formatting, formulas, summaries, charts and reporting.</p><p><strong data-en="Price: Custom quotation" data-bn="মূল্য: কাজ দেখে নির্ধারণ">Price: Custom quotation</strong></p><a class="btn" href="mailto:zakirhs917@gmail.com?subject=Excel%20Reporting%20Quote" data-en="Request a Quote" data-bn="মূল্য জানতে চান">Request a Quote</a></article>
+   <article class="card package-card"><span class="tag" data-en="Package 3" data-bn="প্যাকেজ ৩">Package 3</span><h3 data-en="MIS & Documentation" data-bn="এমআইএস ও ডকুমেন্টেশন">MIS & Documentation</h3><p data-en="For structured records, document formatting and administrative data support." data-bn="সুশৃঙ্খল রেকর্ড, ডকুমেন্ট ফরম্যাটিং ও প্রশাসনিক ডাটা সহায়তার জন্য।">For structured records, document formatting and administrative data support.</p><p><strong data-en="Price: Custom quotation" data-bn="মূল্য: কাজ দেখে নির্ধারণ">Price: Custom quotation</strong></p><a class="btn" href="mailto:zakirhs917@gmail.com?subject=MIS%20Documentation%20Quote" data-en="Request a Quote" data-bn="মূল্য জানতে চান">Request a Quote</a></article>
+  </div>
+ </div>
+</section>
+
 <section id="training">
  <div class="inner">
   <h2 data-en="Online Training" data-bn="অনলাইন প্রশিক্ষণ">Online Training</h2>
@@ -173,6 +200,34 @@ footer{background:#0b1b2d;color:#dce5ef;text-align:center;padding:26px 7%;font-s
  </div>
 </section>
 </main>
+
+<section id="policies" class="soft">
+ <div class="inner">
+  <h2 data-en="Privacy & Service Terms" data-bn="গোপনীয়তা ও সেবার শর্ত">Privacy & Service Terms</h2>
+  <div class="grid">
+   <article class="card">
+    <h3 data-en="Privacy Policy" data-bn="গোপনীয়তা নীতি">Privacy Policy</h3>
+    <ul class="policy-list">
+     <li data-en="When you contact us, we may receive the name, email address, phone number and message you choose to submit." data-bn="আপনি যোগাযোগ করলে আপনার দেওয়া নাম, ইমেইল, ফোন নম্বর ও বার্তা আমরা পেতে পারি।">When you contact us, we may receive the name, email address, phone number and message you choose to submit.</li>
+     <li data-en="We use inquiry details only to respond to your request and discuss the service." data-bn="আপনার অনুরোধের উত্তর দেওয়া এবং সেবা নিয়ে আলোচনার জন্যই যোগাযোগের তথ্য ব্যবহার করা হবে।">We use inquiry details only to respond to your request and discuss the service.</li>
+     <li data-en="Please do not send passwords, bank details, identity documents or other sensitive information through the contact form." data-bn="যোগাযোগ ফর্মে পাসওয়ার্ড, ব্যাংক তথ্য, পরিচয়পত্র বা সংবেদনশীল তথ্য পাঠাবেন না।">Please do not send passwords, bank details, identity documents or other sensitive information through the contact form.</li>
+     <li data-en="For questions about information you submitted, email zakirhs917@gmail.com." data-bn="আপনার পাঠানো তথ্য সম্পর্কে প্রশ্ন থাকলে zakirhs917@gmail.com ঠিকানায় ইমেইল করুন।">For questions about information you submitted, email zakirhs917@gmail.com.</li>
+    </ul>
+   </article>
+   <article class="card">
+    <h3 data-en="Service Terms" data-bn="সেবার শর্তাবলি">Service Terms</h3>
+    <ul class="policy-list">
+     <li data-en="A project starts only after the task, deliverables, deadline and price are agreed in writing." data-bn="কাজ, সরবরাহযোগ্য ফলাফল, সময়সীমা ও মূল্য লিখিতভাবে সম্মত হওয়ার পরই কাজ শুরু হবে।">A project starts only after the task, deliverables, deadline and price are agreed in writing.</li>
+     <li data-en="The customer must have the right to share all files and data provided for the work." data-bn="কাজের জন্য দেওয়া ফাইল ও তথ্য ব্যবহারের অধিকার গ্রাহকের থাকতে হবে।">The customer must have the right to share all files and data provided for the work.</li>
+     <li data-en="Prices and delivery times depend on task size and complexity and will be confirmed before work begins." data-bn="কাজের পরিমাণ ও জটিলতার ভিত্তিতে মূল্য ও সরবরাহের সময় নির্ধারিত হবে এবং কাজ শুরুর আগে নিশ্চিত করা হবে।">Prices and delivery times depend on task size and complexity and will be confirmed before work begins.</li>
+     <li data-en="External websites are operated by third parties. We do not control their content, eligibility rules or payment services." data-bn="বাহ্যিক ওয়েবসাইটগুলো তৃতীয় পক্ষ পরিচালনা করে। তাদের কনটেন্ট, যোগ্যতার নিয়ম বা পেমেন্ট সেবা আমাদের নিয়ন্ত্রণে নয়।">External websites are operated by third parties. We do not control their content, eligibility rules or payment services.</li>
+    </ul>
+   </article>
+  </div>
+  <p class="small" data-en="These are general website terms and may be updated as the service develops. Please contact us if you need clarification." data-bn="এগুলো ওয়েবসাইটের সাধারণ শর্ত, সেবার বিকাশের সঙ্গে পরিবর্তিত হতে পারে। কোনো ব্যাখ্যা প্রয়োজন হলে যোগাযোগ করুন।">These are general website terms and may be updated as the service develops. Please contact us if you need clarification.</p>
+ </div>
+</section>
+
 <footer>© <span id="year">2026</span> Zakir Digital World · Netrokona, Bangladesh</footer>
 <script>
 (function(){
